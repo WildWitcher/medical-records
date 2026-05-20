@@ -1,0 +1,11 @@
+# 本地用户配置（包含 vault 绝对路径）
+config.json
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
